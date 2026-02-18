@@ -59,11 +59,7 @@ It makes mathematics interactive and engaging.
 - AI auto-solving robot team
 - Scoreboard system
 - Difficulty levels
+- Leaderboard tracking
 
-Leaderboard tracking
-
-👨‍💻 Developed By
-
-VoltiqueX
-Electronics & Telecommunication Engineer
+Developed By: Gagandeepkaur Saluja
 STEM | Robotics | Embedded Systems
